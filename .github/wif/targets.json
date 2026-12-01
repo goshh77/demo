@@ -28,5 +28,11 @@
     "name": "newprj-harsha",
     "role": "roles/compute.admin",
     "project": "newprj-harsha"
+  },
+  {
+    "type": "project",
+    "name": "newprj-harsha",
+    "role": "roles/container.developer",
+    "project": "newprj-harsha"
   }
 ]

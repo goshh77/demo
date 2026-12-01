@@ -29,6 +29,8 @@ jobs:
           for i in $(seq 1 12); do gcloud projects describe newprj-harsha --format='value(projectId,projectNumber)' && break; [ $i = 12 ] && exit 1; sleep 15; done
       - run: |
           for i in $(seq 1 12); do gcloud projects describe newprj-harsha --format='value(projectId,projectNumber)' && break; [ $i = 12 ] && exit 1; sleep 15; done
+      - run: |
+          for i in $(seq 1 12); do gcloud projects describe newprj-harsha --format='value(projectId,projectNumber)' && break; [ $i = 12 ] && exit 1; sleep 15; done
       # proof for gcp-wif-manager: real STS exchange / impersonation / read-only resource check
       - name: wif-validation
         if: always()
